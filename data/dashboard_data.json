@@ -11,10 +11,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/3585955d8b88f5f4e69bfc3b83d54fc111369346-2560x3412.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/2vf2Das",
    "slug": "shirakawa",
-   "total_days": 137,
-   "avg_hours": 7.7,
+   "total_days": 136,
+   "avg_hours": 7.8,
    "weekday_dist": [
-    18,
+    17,
     12,
     24,
     10,
@@ -23,7 +23,7 @@
     25
    ],
    "monthly": {
-    "2026-06": 21,
+    "2026-06": 20,
     "2026-07": 19,
     "2026-08": 21,
     "2026-09": 19,
@@ -43,7 +43,7 @@
     "2026-12-13",
     "2026-12-14"
    ],
-   "freq_per_week": 79.9,
+   "freq_per_week": 79.3,
    "stores_worked": [
     "新橋店"
    ]
@@ -59,7 +59,7 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/5b528da5eb53d124a39d99cc082cb770bd39e935-1108x1478.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "momo",
-   "total_days": 134,
+   "total_days": 135,
    "avg_hours": 7.7,
    "weekday_dist": [
     19,
@@ -68,7 +68,7 @@
     14,
     16,
     23,
-    23
+    24
    ],
    "monthly": {
     "2026-06": 18,
@@ -76,10 +76,9 @@
     "2026-08": 22,
     "2026-09": 20,
     "2026-10": 26,
-    "2026-11": 24
+    "2026-11": 25
    },
    "recent_dates": [
-    "2026-11-16",
     "2026-11-17",
     "2026-11-18",
     "2026-11-20",
@@ -88,9 +87,10 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-29"
    ],
-   "freq_per_week": 85.3,
+   "freq_per_week": 78.8,
    "stores_worked": [
     "千葉本店"
    ]
@@ -106,10 +106,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/b10018fcbe6222deb601c45b50a9c0413f30c836-962x1704.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/gmAO0hZ",
    "slug": "miura",
-   "total_days": 109,
-   "avg_hours": 8.3,
+   "total_days": 108,
+   "avg_hours": 8.2,
    "weekday_dist": [
-    20,
+    19,
     22,
     14,
     19,
@@ -118,7 +118,7 @@
     2
    ],
    "monthly": {
-    "2026-06": 16,
+    "2026-06": 15,
     "2026-07": 17,
     "2026-08": 15,
     "2026-09": 16,
@@ -138,7 +138,7 @@
     "2026-12-14",
     "2026-12-15"
    ],
-   "freq_per_week": 54.5,
+   "freq_per_week": 54.0,
    "stores_worked": [
     "新橋店"
    ]
@@ -154,10 +154,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/d4416fb62e629176b54c4f5985f4c0e8f8e18112-1108x1477.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "kimura",
-   "total_days": 99,
+   "total_days": 98,
    "avg_hours": 5.9,
    "weekday_dist": [
-    23,
+    22,
     23,
     3,
     24,
@@ -166,7 +166,7 @@
     0
    ],
    "monthly": {
-    "2026-06": 17,
+    "2026-06": 16,
     "2026-07": 14,
     "2026-08": 15,
     "2026-09": 13,
@@ -186,7 +186,7 @@
     "2026-12-14",
     "2026-12-15"
    ],
-   "freq_per_week": 46.2,
+   "freq_per_week": 45.7,
    "stores_worked": [
     "新橋店"
    ]
@@ -298,10 +298,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/201467e083d066ea8ad4e9d1338934910d3451c1-1280x1663.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/N3S1ixVN",
    "slug": "sena1",
-   "total_days": 78,
+   "total_days": 77,
    "avg_hours": 7.2,
    "weekday_dist": [
-    15,
+    14,
     14,
     15,
     12,
@@ -310,7 +310,7 @@
     6
    ],
    "monthly": {
-    "2026-06": 8,
+    "2026-06": 7,
     "2026-07": 9,
     "2026-08": 13,
     "2026-09": 13,
@@ -330,7 +330,7 @@
     "2026-12-06",
     "2026-12-09"
    ],
-   "freq_per_week": 26.0,
+   "freq_per_week": 25.7,
    "stores_worked": [
     "新橋店",
     "西葛西店"
@@ -347,10 +347,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/2832a9336460ea6689481948b2532edc6e2e0da2-965x1514.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "ito",
-   "total_days": 71,
+   "total_days": 70,
    "avg_hours": 6.5,
    "weekday_dist": [
-    14,
+    13,
     7,
     12,
     8,
@@ -359,7 +359,7 @@
     6
    ],
    "monthly": {
-    "2026-06": 11,
+    "2026-06": 10,
     "2026-07": 14,
     "2026-08": 11,
     "2026-09": 8,
@@ -379,7 +379,7 @@
     "2026-12-02",
     "2026-12-06"
    ],
-   "freq_per_week": 19.9,
+   "freq_per_week": 19.6,
    "stores_worked": [
     "西葛西店"
    ]
@@ -395,10 +395,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/03890a0d18e6c537b9108ffa996ff88485aa5ae6-384x509.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/osnaAQD",
    "slug": "yo",
-   "total_days": 70,
+   "total_days": 69,
    "avg_hours": 8.5,
    "weekday_dist": [
-    18,
+    17,
     6,
     6,
     18,
@@ -407,7 +407,7 @@
     4
    ],
    "monthly": {
-    "2026-06": 12,
+    "2026-06": 11,
     "2026-07": 12,
     "2026-08": 16,
     "2026-09": 7,
@@ -427,7 +427,7 @@
     "2026-12-02",
     "2026-12-05"
    ],
-   "freq_per_week": 16.3,
+   "freq_per_week": 16.1,
    "stores_worked": [
     "千葉本店"
    ]
@@ -443,39 +443,39 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/56c90590dcc26c8cab812f04e2cdf009aab65b25-1117x1467.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "yumeno",
-   "total_days": 66,
+   "total_days": 64,
    "avg_hours": 6.8,
    "weekday_dist": [
-    12,
+    11,
     11,
     14,
     9,
-    14,
+    13,
     0,
     6
    ],
    "monthly": {
-    "2026-06": 10,
+    "2026-06": 9,
     "2026-07": 4,
     "2026-08": 6,
     "2026-09": 13,
     "2026-10": 11,
     "2026-11": 13,
-    "2026-12": 9
+    "2026-12": 8
    },
    "recent_dates": [
+    "2026-11-23",
     "2026-11-29",
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04",
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-15"
    ],
-   "freq_per_week": 28.9,
+   "freq_per_week": 20.4,
    "stores_worked": [
     "千葉本店"
    ]
@@ -491,10 +491,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/3c0591469d171ed9d3025b19b0bbba6cdb14e659-384x512.webp?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "toda",
-   "total_days": 64,
+   "total_days": 63,
    "avg_hours": 5.2,
    "weekday_dist": [
-    8,
+    7,
     24,
     3,
     3,
@@ -503,7 +503,7 @@
     0
    ],
    "monthly": {
-    "2026-06": 12,
+    "2026-06": 11,
     "2026-07": 11,
     "2026-08": 9,
     "2026-09": 11,
@@ -523,7 +523,7 @@
     "2026-12-08",
     "2026-12-11"
    ],
-   "freq_per_week": 12.8,
+   "freq_per_week": 12.6,
    "stores_worked": [
     "千葉本店"
    ]
@@ -635,10 +635,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/20d5dfe901a8c72c142ec3e371f105cb96ecd8cc-1108x1477.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "tsuchiya",
-   "total_days": 23,
-   "avg_hours": 5.1,
+   "total_days": 22,
+   "avg_hours": 5.2,
    "weekday_dist": [
-    5,
+    4,
     3,
     3,
     5,
@@ -647,7 +647,7 @@
     0
    ],
    "monthly": {
-    "2026-06": 9,
+    "2026-06": 8,
     "2026-07": 8,
     "2026-08": 5,
     "2026-10": 1
@@ -848,6 +848,39 @@
    ]
   },
   {
+   "id": "ac03b076-49a4-4f4a-803d-247cd6d97a69",
+   "name": "天海-Amami-",
+   "store": "千葉本店",
+   "new": true,
+   "english": null,
+   "enroll_date": "2026-11-28",
+   "description": "期待の新人がデビューでございます。\n平素よりBODYSPAをご利用いただいているお客様、\nそしてこれからご利用をご検討されている皆さまへ。\n\nこのたびご紹介するのは、まさに極上の逸材です!!\n\n視界に入った瞬間、自然と目が奪われるキレカワ系ルックス。\nまさに完璧なシルエットを誇る女性です。\n\nそして、施術スタイルもまた唯一無二のハイクラス。\n彼女の“技”は、ただのマッサージとはまったくの別物です。\n五感を刺激するその施術は、まさに極上の極み",
+   "image": "https://cdn.sanity.io/images/64ec3zln/production/d1454e997f5077ddee4420891ab76f0ed0888557-890x1004.jpg?w=400&h=600&fit=crop",
+   "line_url": null,
+   "slug": "Amami",
+   "total_days": 1,
+   "avg_hours": 4.5,
+   "weekday_dist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "monthly": {
+    "2026-11": 1
+   },
+   "recent_dates": [
+    "2026-11-29"
+   ],
+   "freq_per_week": 0,
+   "stores_worked": [
+    "千葉本店"
+   ]
+  },
+  {
    "id": "db16aad0-5b4e-43ca-8376-6e02648e44c9",
    "name": "佐野 -Sano-",
    "store": "千葉本店",
@@ -909,13 +942,13 @@
   }
  ],
  "week_apr18": {},
- "total_schedules": 4182,
+ "total_schedules": 4161,
  "date_range": {
-  "from": "2026-06-01",
+  "from": "2026-06-02",
   "to": "2026-12-15"
  },
- "generated_at": "2026-11-28T12:00:01.805980+09:00",
- "today": "2026-11-28",
+ "generated_at": "2026-11-29T10:45:48.062009+09:00",
+ "today": "2026-11-29",
  "stores": [
   {
    "id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
