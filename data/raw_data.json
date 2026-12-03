@@ -483,8 +483,8 @@
    "enrollDate": "2026-04-02",
    "image": {
     "asset": {
-     "_id": "image-201467e083d066ea8ad4e9d1338934910d3451c1-1280x1663-jpg",
-     "url": "https://cdn.sanity.io/images/64ec3zln/production/201467e083d066ea8ad4e9d1338934910d3451c1-1280x1663.jpg"
+     "_id": "image-5dac2acd0738400c3ae44607e2dc8db14df09d92-1100x1430-png",
+     "url": "https://cdn.sanity.io/images/64ec3zln/production/5dac2acd0738400c3ae44607e2dc8db14df09d92-1100x1430.png"
     }
    },
    "lineUrl": "https://lin.ee/N3S1ixVN",
@@ -494,8 +494,8 @@
     {
      "image": {
       "asset": {
-       "_id": "image-ab1fe5335b9195d495889515a92a6d076595b2e5-1280x1663-avif",
-       "url": "https://cdn.sanity.io/images/64ec3zln/production/ab1fe5335b9195d495889515a92a6d076595b2e5-1280x1663.avif"
+       "_id": "image-84790a35ad4bbfc074ea4464c1ec2e0e2e1adfab-1100x1430-webp",
+       "url": "https://cdn.sanity.io/images/64ec3zln/production/84790a35ad4bbfc074ea4464c1ec2e0e2e1adfab-1100x1430.webp"
       }
      }
     },
@@ -1948,270 +1948,6 @@
   }
  ],
  "schedules": [
-  {
-   "from": "2026-06-06T10:00:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "6524b5ba-830f-4284-99ec-442fd4ec7c7c",
-    "name": "加賀 -Kaga-"
-   },
-   "to": "2026-06-06T17:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T10:00:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "72ee600d-1f81-4825-b855-4dc9d0705aad",
-    "name": "奥村-Okumura-"
-   },
-   "to": "2026-06-06T17:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T10:00:00+09:00",
-   "store": {
-    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
-    "name": "千葉本店 -Chiba-"
-   },
-   "therapist": {
-    "_id": "e5132e8b-a64d-42f9-9e56-14ca79362a07",
-    "name": "五十嵐 -Igarashi-"
-   },
-   "to": "2026-06-06T17:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T10:00:00+09:00",
-   "store": {
-    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
-    "name": "千葉本店 -Chiba-"
-   },
-   "therapist": {
-    "_id": "ad2e6381-3aca-4748-80c1-35d452bc4c1c",
-    "name": "佐山 -Sayama-"
-   },
-   "to": "2026-06-06T22:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T11:00:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "45633617-4ffd-48e6-a998-44faa90dc57c",
-    "name": "花宮 -Hanamiya-"
-   },
-   "to": "2026-06-06T18:30:00+09:00"
-  },
-  {
-   "from": "2026-06-06T11:00:00+09:00",
-   "store": {
-    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
-    "name": "千葉本店 -Chiba-"
-   },
-   "therapist": {
-    "_id": "a6c278ed-7346-496e-925c-f1b1a698e09f",
-    "name": "愛川 -Aikawa-"
-   },
-   "to": "2026-06-06T18:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T13:00:00+09:00",
-   "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "7989ba40-5a67-4c3f-b2bd-e3a81174a821",
-    "name": "井口 -Iguchi-"
-   },
-   "to": "2026-06-06T20:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T13:00:00+09:00",
-   "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "ea1097b7-89c1-4da0-b3b5-b2f017272114",
-    "name": "桃瀬 -Momose-"
-   },
-   "to": "2026-06-06T19:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T14:00:00+09:00",
-   "store": {
-    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
-    "name": "千葉本店 -Chiba-"
-   },
-   "therapist": {
-    "_id": "c9daa4a6-904a-4907-8a40-80c324e12557",
-    "name": "森下 -Morishita-"
-   },
-   "to": "2026-06-06T22:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T14:00:00+09:00",
-   "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "5d62c55c-720d-4f8f-8cf4-4c9fff4d528f",
-    "name": "黒木 -Kuroki-"
-   },
-   "to": "2026-06-06T20:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T14:00:00+09:00",
-   "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "e88bf8f1-1769-4493-884d-43dcbff23faf",
-    "name": "南條 -Nanjou-"
-   },
-   "to": "2026-06-06T16:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T15:00:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "dc741ae1-7859-48cd-9124-d3ccad4e1f88",
-    "name": "佐々木 -Sasaki-"
-   },
-   "to": "2026-06-06T22:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T16:00:00+09:00",
-   "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "e29a6f53-9c0f-4094-ba7a-2dbd19ac546d",
-    "name": "綾波 -Ayanami-"
-   },
-   "to": "2026-06-06T22:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T16:00:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "a6575bc3-6a1a-4e3c-8d32-a68cc6e26141",
-    "name": "永瀬 -Nagase-"
-   },
-   "to": "2026-06-06T22:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T19:30:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "5956e246-9d96-49ae-b723-ef5ffd536f3a",
-    "name": "金子 -Kaneko-"
-   },
-   "to": "2026-06-07T05:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T20:00:00+09:00",
-   "store": {
-    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
-    "name": "千葉本店 -Chiba-"
-   },
-   "therapist": {
-    "_id": "1096caa5-0d04-4dc7-b605-1707124067a4",
-    "name": "飛鳥 -Asuka-"
-   },
-   "to": "2026-06-07T05:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T20:00:00+09:00",
-   "store": {
-    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
-    "name": "千葉本店 -Chiba-"
-   },
-   "therapist": {
-    "_id": "6e77c384-f0f3-43d7-8513-b9133b511831",
-    "name": "平野 -Hirano-"
-   },
-   "to": "2026-06-07T05:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T20:00:00+09:00",
-   "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "f8a78dba-f4f6-4a66-9f4a-8f50117e3d53",
-    "name": "梅田 -Umeda-"
-   },
-   "to": "2026-06-07T03:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T20:00:00+09:00",
-   "store": {
-    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
-    "name": "千葉本店 -Chiba-"
-   },
-   "therapist": {
-    "_id": "39c97c6e-7160-4013-a7fa-f34f7c693689",
-    "name": "百瀬 -Momose-"
-   },
-   "to": "2026-06-07T05:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T21:00:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "05f91188-a969-4fe7-94a2-42cb882a1aa3",
-    "name": "三浦 -Miura-"
-   },
-   "to": "2026-06-07T05:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T21:00:00+09:00",
-   "store": {
-    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
-    "name": "新橋店 -Shinbashi-"
-   },
-   "therapist": {
-    "_id": "95b2c45c-de06-4b6a-b28d-391d21f0bb10",
-    "name": "和田 -Wada-"
-   },
-   "to": "2026-06-07T05:00:00+09:00"
-  },
-  {
-   "from": "2026-06-06T21:00:00+09:00",
-   "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "692d5328-3690-4b23-961c-f13a33eb483a",
-    "name": "岡 -Oka-"
-   },
-   "to": "2026-06-07T05:00:00+09:00"
-  },
   {
    "from": "2026-06-07T00:00:00+09:00",
    "store": {
@@ -48787,18 +48523,6 @@
   {
    "from": "2026-12-03T10:00:00+09:00",
    "store": {
-    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
-    "name": "西葛西店 -Nishikasai-"
-   },
-   "therapist": {
-    "_id": "8a983dfa-49ef-4c03-9144-d741fba0d06b",
-    "name": "姫川 -Himekawa-"
-   },
-   "to": "2026-12-03T22:00:00+09:00"
-  },
-  {
-   "from": "2026-12-03T10:00:00+09:00",
-   "store": {
     "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
     "name": "千葉本店 -Chiba-"
    },
@@ -48830,7 +48554,7 @@
     "_id": "e88bf8f1-1769-4493-884d-43dcbff23faf",
     "name": "南條 -Nanjou-"
    },
-   "to": "2026-12-03T16:00:00+09:00"
+   "to": "2026-12-03T16:30:00+09:00"
   },
   {
    "from": "2026-12-03T10:30:00+09:00",
@@ -48951,6 +48675,18 @@
     "name": "双葉 -Futaba-"
    },
    "to": "2026-12-04T03:00:00+09:00"
+  },
+  {
+   "from": "2026-12-03T18:00:00+09:00",
+   "store": {
+    "_id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
+    "name": "西葛西店 -Nishikasai-"
+   },
+   "therapist": {
+    "_id": "8a983dfa-49ef-4c03-9144-d741fba0d06b",
+    "name": "姫川 -Himekawa-"
+   },
+   "to": "2026-12-04T02:00:00+09:00"
   },
   {
    "from": "2026-12-03T18:00:00+09:00",
@@ -49095,6 +48831,30 @@
     "name": "河田 -Kawata-"
    },
    "to": "2026-12-04T16:00:00+09:00"
+  },
+  {
+   "from": "2026-12-04T10:00:00+09:00",
+   "store": {
+    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
+    "name": "千葉本店 -Chiba-"
+   },
+   "therapist": {
+    "_id": "ad2a2318-5667-425f-80d3-aea26359cea9",
+    "name": "玉森 -Tamamori-"
+   },
+   "to": "2026-12-04T17:00:00+09:00"
+  },
+  {
+   "from": "2026-12-04T10:00:00+09:00",
+   "store": {
+    "_id": "ec678b80-b776-402c-a48c-986b5aef3286",
+    "name": "新橋店 -Shinbashi-"
+   },
+   "therapist": {
+    "_id": "e5873f2a-cf81-473e-a0f3-357691b70202",
+    "name": "松島 -Matsushima-"
+   },
+   "to": "2026-12-04T15:00:00+09:00"
   },
   {
    "from": "2026-12-04T10:00:00+09:00",
@@ -49285,6 +49045,18 @@
    "therapist": {
     "_id": "2afbd624-94ce-4b7f-b222-b04ae125d8cc",
     "name": "早乙女 -Saotome-"
+   },
+   "to": "2026-12-05T05:00:00+09:00"
+  },
+  {
+   "from": "2026-12-04T23:00:00+09:00",
+   "store": {
+    "_id": "f7195559-43ba-42fc-959d-2033f72b0b2b",
+    "name": "千葉本店 -Chiba-"
+   },
+   "therapist": {
+    "_id": "39c97c6e-7160-4013-a7fa-f34f7c693689",
+    "name": "百瀬 -Momose-"
    },
    "to": "2026-12-05T05:00:00+09:00"
   },
@@ -51791,5 +51563,5 @@
    "name": "千葉本店 -Chiba-"
   }
  ],
- "fetched_at": "2026-12-03T01:30:53.463404+09:00"
+ "fetched_at": "2026-12-04T05:47:53.709071+09:00"
 }
