@@ -11,14 +11,14 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/5b528da5eb53d124a39d99cc082cb770bd39e935-1108x1478.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "momo",
-   "total_days": 136,
+   "total_days": 137,
    "avg_hours": 7.7,
    "weekday_dist": [
     20,
     19,
     21,
     14,
-    16,
+    17,
     22,
     24
    ],
@@ -29,10 +29,9 @@
     "2026-09": 20,
     "2026-10": 26,
     "2026-11": 26,
-    "2026-12": 8
+    "2026-12": 9
    },
    "recent_dates": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -41,9 +40,10 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-11"
    ],
-   "freq_per_week": 95.2,
+   "freq_per_week": 87.2,
    "stores_worked": [
     "千葉本店"
    ]
@@ -59,19 +59,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/3585955d8b88f5f4e69bfc3b83d54fc111369346-2560x3412.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/2vf2Das",
    "slug": "shirakawa",
-   "total_days": 129,
+   "total_days": 128,
    "avg_hours": 7.8,
    "weekday_dist": [
     16,
     11,
     22,
     8,
-    26,
+    25,
     22,
     24
    ],
    "monthly": {
-    "2026-06": 13,
+    "2026-06": 12,
     "2026-07": 19,
     "2026-08": 21,
     "2026-09": 19,
@@ -91,7 +91,7 @@
     "2026-12-13",
     "2026-12-14"
    ],
-   "freq_per_week": 75.2,
+   "freq_per_week": 74.7,
    "stores_worked": [
     "新橋店"
    ]
@@ -155,19 +155,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/2aac0732ab02cd23da126dac6c34951824511df2-1041x1572.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "futaba2",
-   "total_days": 96,
+   "total_days": 95,
    "avg_hours": 7.9,
    "weekday_dist": [
     16,
     13,
     14,
     9,
-    21,
+    20,
     16,
     7
    ],
    "monthly": {
-    "2026-06": 7,
+    "2026-06": 6,
     "2026-07": 16,
     "2026-08": 10,
     "2026-09": 13,
@@ -187,7 +187,7 @@
     "2026-12-14",
     "2026-12-15"
    ],
-   "freq_per_week": 61.1,
+   "freq_per_week": 60.5,
    "stores_worked": [
     "千葉本店"
    ]
@@ -203,19 +203,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/d4416fb62e629176b54c4f5985f4c0e8f8e18112-1108x1477.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "kimura",
-   "total_days": 92,
+   "total_days": 91,
    "avg_hours": 5.9,
    "weekday_dist": [
     21,
     21,
     3,
     22,
-    25,
+    24,
     0,
     0
    ],
    "monthly": {
-    "2026-06": 10,
+    "2026-06": 9,
     "2026-07": 14,
     "2026-08": 15,
     "2026-09": 13,
@@ -235,7 +235,7 @@
     "2026-12-14",
     "2026-12-15"
    ],
-   "freq_per_week": 42.9,
+   "freq_per_week": 42.5,
    "stores_worked": [
     "新橋店"
    ]
@@ -396,19 +396,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/03890a0d18e6c537b9108ffa996ff88485aa5ae6-384x509.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/osnaAQD",
    "slug": "yo",
-   "total_days": 66,
+   "total_days": 65,
    "avg_hours": 8.4,
    "weekday_dist": [
     17,
     5,
     6,
     17,
-    6,
+    5,
     11,
     4
    ],
    "monthly": {
-    "2026-06": 8,
+    "2026-06": 7,
     "2026-07": 12,
     "2026-08": 16,
     "2026-09": 7,
@@ -428,7 +428,7 @@
     "2026-12-02",
     "2026-12-05"
    ],
-   "freq_per_week": 15.4,
+   "freq_per_week": 15.2,
    "stores_worked": [
     "千葉本店"
    ]
@@ -482,6 +482,55 @@
    ]
   },
   {
+   "id": "e432ac2f-8091-4d70-820b-ce223d5f86af",
+   "name": "大塚 -Otsuka-",
+   "store": "新橋店",
+   "new": null,
+   "english": false,
+   "enroll_date": null,
+   "description": "【知る人ぞ知るキャリアベテラン選手♪】\n受付兼セラピスト講師＆施術もしちゃうトリプルウーマン！\nパワーあふれる施術と丁寧で優しいタッチの緩急に病みつき間違いなし！\nマッサージの技術と濃厚フルボディシャンプーで至福のひと時…\nトーク力もピカイチで癒しに楽しいひと時を...",
+   "image": "https://cdn.sanity.io/images/64ec3zln/production/42f033ee8e78ca62f729c5b08fa00cffaac94fef-3072x3822.jpg?w=400&h=600&fit=crop",
+   "line_url": "https://lin.ee/T9NDLro",
+   "slug": "otsuka",
+   "total_days": 60,
+   "avg_hours": 6.2,
+   "weekday_dist": [
+    12,
+    0,
+    15,
+    16,
+    16,
+    1,
+    0
+   ],
+   "monthly": {
+    "2026-06": 8,
+    "2026-07": 10,
+    "2026-08": 8,
+    "2026-09": 12,
+    "2026-10": 11,
+    "2026-11": 7,
+    "2026-12": 4
+   },
+   "recent_dates": [
+    "2026-11-11",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-18",
+    "2026-11-25",
+    "2026-11-27",
+    "2026-12-07",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "freq_per_week": 14.0,
+   "stores_worked": [
+    "新橋店",
+    "西葛西店"
+   ]
+  },
+  {
    "id": "d47170a4-fdbf-4ee8-aea3-863ea41d5d18",
    "name": "戸田 -Toda-",
    "store": "千葉本店",
@@ -492,19 +541,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/3c0591469d171ed9d3025b19b0bbba6cdb14e659-384x512.webp?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "toda",
-   "total_days": 59,
+   "total_days": 58,
    "avg_hours": 5.1,
    "weekday_dist": [
     6,
     23,
     2,
     3,
-    23,
+    22,
     2,
     0
    ],
    "monthly": {
-    "2026-06": 6,
+    "2026-06": 5,
     "2026-07": 11,
     "2026-08": 9,
     "2026-09": 11,
@@ -524,58 +573,9 @@
     "2026-12-11",
     "2026-12-15"
    ],
-   "freq_per_week": 11.8,
+   "freq_per_week": 11.6,
    "stores_worked": [
     "千葉本店"
-   ]
-  },
-  {
-   "id": "e432ac2f-8091-4d70-820b-ce223d5f86af",
-   "name": "大塚 -Otsuka-",
-   "store": "新橋店",
-   "new": null,
-   "english": false,
-   "enroll_date": null,
-   "description": "【知る人ぞ知るキャリアベテラン選手♪】\n受付兼セラピスト講師＆施術もしちゃうトリプルウーマン！\nパワーあふれる施術と丁寧で優しいタッチの緩急に病みつき間違いなし！\nマッサージの技術と濃厚フルボディシャンプーで至福のひと時…\nトーク力もピカイチで癒しに楽しいひと時を...",
-   "image": "https://cdn.sanity.io/images/64ec3zln/production/42f033ee8e78ca62f729c5b08fa00cffaac94fef-3072x3822.jpg?w=400&h=600&fit=crop",
-   "line_url": "https://lin.ee/T9NDLro",
-   "slug": "otsuka",
-   "total_days": 59,
-   "avg_hours": 6.2,
-   "weekday_dist": [
-    12,
-    0,
-    15,
-    16,
-    15,
-    1,
-    0
-   ],
-   "monthly": {
-    "2026-06": 8,
-    "2026-07": 10,
-    "2026-08": 8,
-    "2026-09": 12,
-    "2026-10": 11,
-    "2026-11": 7,
-    "2026-12": 3
-   },
-   "recent_dates": [
-    "2026-11-05",
-    "2026-11-11",
-    "2026-11-13",
-    "2026-11-16",
-    "2026-11-18",
-    "2026-11-25",
-    "2026-11-27",
-    "2026-12-07",
-    "2026-12-09",
-    "2026-12-10"
-   ],
-   "freq_per_week": 11.8,
-   "stores_worked": [
-    "新橋店",
-    "西葛西店"
    ]
   },
   {
@@ -589,19 +589,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/761d2ef2f8ea094b83dca00866ea1927ad226ceb-640x853.webp?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/o6PkDwI",
    "slug": "mori",
-   "total_days": 55,
+   "total_days": 54,
    "avg_hours": 6.5,
    "weekday_dist": [
     10,
     7,
     13,
     8,
-    8,
+    7,
     4,
     5
    ],
    "monthly": {
-    "2026-06": 8,
+    "2026-06": 7,
     "2026-07": 7,
     "2026-08": 9,
     "2026-09": 5,
@@ -621,7 +621,7 @@
     "2026-12-10",
     "2026-12-13"
    ],
-   "freq_per_week": 12.0,
+   "freq_per_week": 11.8,
    "stores_worked": [
     "千葉本店"
    ]
@@ -637,19 +637,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/5bee36833fd1a451b806edf0af096f1526f04dd1-1128x1442.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "umeda",
-   "total_days": 21,
+   "total_days": 20,
    "avg_hours": 7.3,
    "weekday_dist": [
     0,
     0,
     0,
     0,
-    6,
+    5,
     15,
     0
    ],
    "monthly": {
-    "2026-06": 5,
+    "2026-06": 4,
     "2026-07": 7,
     "2026-08": 3,
     "2026-09": 1,
@@ -669,7 +669,7 @@
     "2026-11-21",
     "2026-12-12"
    ],
-   "freq_per_week": 1.1,
+   "freq_per_week": 1.0,
    "stores_worked": [
     "西葛西店"
    ]
@@ -952,13 +952,13 @@
   }
  ],
  "week_apr18": {},
- "total_schedules": 4043,
+ "total_schedules": 4022,
  "date_range": {
-  "from": "2026-06-12",
+  "from": "2026-06-13",
   "to": "2026-12-15"
  },
- "generated_at": "2026-12-09T14:13:35.488178+09:00",
- "today": "2026-12-09",
+ "generated_at": "2026-12-10T18:07:50.471350+09:00",
+ "today": "2026-12-10",
  "stores": [
   {
    "id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
