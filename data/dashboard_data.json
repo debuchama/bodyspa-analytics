@@ -19,20 +19,19 @@
     22,
     15,
     17,
-    22,
-    24
+    23,
+    23
    ],
    "monthly": {
-    "2026-06": 6,
+    "2026-06": 5,
     "2026-07": 24,
     "2026-08": 22,
     "2026-09": 20,
     "2026-10": 26,
     "2026-11": 26,
-    "2026-12": 15
+    "2026-12": 16
    },
    "recent_dates": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-11",
@@ -41,9 +40,10 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-19"
    ],
-   "freq_per_week": 97.3,
+   "freq_per_week": 88.5,
    "stores_worked": [
     "千葉本店"
    ]
@@ -59,7 +59,7 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/3585955d8b88f5f4e69bfc3b83d54fc111369346-2560x3412.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/2vf2Das",
    "slug": "shirakawa",
-   "total_days": 133,
+   "total_days": 132,
    "avg_hours": 7.9,
    "weekday_dist": [
     16,
@@ -68,10 +68,10 @@
     9,
     26,
     22,
-    24
+    23
    ],
    "monthly": {
-    "2026-06": 5,
+    "2026-06": 4,
     "2026-07": 19,
     "2026-08": 21,
     "2026-09": 19,
@@ -92,7 +92,7 @@
     "2026-12-29",
     "2027-01-05"
    ],
-   "freq_per_week": 51.7,
+   "freq_per_week": 51.3,
    "stores_worked": [
     "新橋店"
    ]
@@ -304,7 +304,7 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/40b7c434aeb420771b51c595a6f788735779e1a7-1108x1477.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/l16IZaL",
    "slug": "Aozora",
-   "total_days": 83,
+   "total_days": 82,
    "avg_hours": 9.7,
    "weekday_dist": [
     8,
@@ -313,10 +313,10 @@
     15,
     5,
     11,
-    15
+    14
    ],
    "monthly": {
-    "2026-06": 6,
+    "2026-06": 5,
     "2026-07": 15,
     "2026-08": 13,
     "2026-09": 9,
@@ -336,7 +336,7 @@
     "2026-12-28",
     "2026-12-29"
    ],
-   "freq_per_week": 30.6,
+   "freq_per_week": 30.2,
    "stores_worked": [
     "千葉本店"
    ]
@@ -449,7 +449,7 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/56c90590dcc26c8cab812f04e2cdf009aab65b25-1117x1467.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "yumeno",
-   "total_days": 64,
+   "total_days": 63,
    "avg_hours": 6.8,
    "weekday_dist": [
     12,
@@ -458,10 +458,10 @@
     9,
     13,
     0,
-    6
+    5
    ],
    "monthly": {
-    "2026-06": 4,
+    "2026-06": 3,
     "2026-07": 4,
     "2026-08": 6,
     "2026-09": 13,
@@ -481,7 +481,7 @@
     "2026-12-28",
     "2026-12-30"
    ],
-   "freq_per_week": 19.5,
+   "freq_per_week": 19.2,
    "stores_worked": [
     "千葉本店"
    ]
@@ -959,13 +959,13 @@
   }
  ],
  "week_apr18": {},
- "total_schedules": 4203,
+ "total_schedules": 4191,
  "date_range": {
-  "from": "2026-06-21",
+  "from": "2026-06-22",
   "to": "2027-01-05"
  },
- "generated_at": "2026-12-18T09:04:03.806978+09:00",
- "today": "2026-12-18",
+ "generated_at": "2026-12-19T09:00:13.317639+09:00",
+ "today": "2026-12-19",
  "stores": [
   {
    "id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
