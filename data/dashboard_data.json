@@ -11,27 +11,26 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/5b528da5eb53d124a39d99cc082cb770bd39e935-1108x1478.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "momo",
-   "total_days": 139,
+   "total_days": 138,
    "avg_hours": 7.7,
    "weekday_dist": [
     20,
-    19,
-    23,
+    20,
+    21,
     15,
     18,
     22,
     22
    ],
    "monthly": {
-    "2026-07": 24,
+    "2026-07": 22,
     "2026-08": 22,
     "2026-09": 20,
     "2026-10": 26,
     "2026-11": 26,
-    "2026-12": 21
+    "2026-12": 22
    },
    "recent_dates": [
-    "2026-12-14",
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
@@ -40,9 +39,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-25",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
-   "freq_per_week": 69.5,
+   "freq_per_week": 69.0,
    "stores_worked": [
     "千葉本店"
    ]
@@ -58,19 +58,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/3585955d8b88f5f4e69bfc3b83d54fc111369346-2560x3412.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/2vf2Das",
    "slug": "shirakawa",
-   "total_days": 134,
+   "total_days": 133,
    "avg_hours": 8.0,
    "weekday_dist": [
     16,
     13,
-    22,
+    21,
     10,
     28,
     22,
     23
    ],
    "monthly": {
-    "2026-07": 19,
+    "2026-07": 18,
     "2026-08": 21,
     "2026-09": 19,
     "2026-10": 23,
@@ -90,7 +90,7 @@
     "2027-01-14",
     "2027-01-15"
    ],
-   "freq_per_week": 49.4,
+   "freq_per_week": 49.0,
    "stores_worked": [
     "新橋店"
    ]
@@ -106,11 +106,11 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/2aac0732ab02cd23da126dac6c34951824511df2-1041x1572.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "futaba2",
-   "total_days": 115,
+   "total_days": 114,
    "avg_hours": 8.0,
    "weekday_dist": [
     19,
-    16,
+    15,
     17,
     13,
     22,
@@ -123,7 +123,7 @@
     "2026-09": 13,
     "2026-10": 16,
     "2026-11": 22,
-    "2026-12": 26,
+    "2026-12": 25,
     "2027-01": 12
    },
    "recent_dates": [
@@ -138,7 +138,7 @@
     "2027-01-14",
     "2027-01-15"
    ],
-   "freq_per_week": 80.5,
+   "freq_per_week": 79.8,
    "stores_worked": [
     "千葉本店"
    ]
@@ -250,10 +250,10 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/5dac2acd0738400c3ae44607e2dc8db14df09d92-1100x1430.png?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/N3S1ixVN",
    "slug": "sena1",
-   "total_days": 89,
+   "total_days": 88,
    "avg_hours": 7.2,
    "weekday_dist": [
-    18,
+    17,
     15,
     15,
     16,
@@ -267,14 +267,14 @@
     "2026-09": 13,
     "2026-10": 14,
     "2026-11": 18,
-    "2026-12": 16,
+    "2026-12": 15,
     "2027-01": 6
    },
    "recent_dates": [
+    "2026-12-19",
     "2026-12-21",
     "2026-12-24",
     "2026-12-26",
-    "2026-12-28",
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
@@ -282,7 +282,7 @@
     "2027-01-12",
     "2027-01-15"
    ],
-   "freq_per_week": 24.9,
+   "freq_per_week": 22.8,
    "stores_worked": [
     "西葛西店",
     "新橋店"
@@ -347,19 +347,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/2832a9336460ea6689481948b2532edc6e2e0da2-965x1514.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "ito",
-   "total_days": 72,
+   "total_days": 71,
    "avg_hours": 6.1,
    "weekday_dist": [
     9,
     8,
-    13,
+    12,
     8,
     14,
     14,
     6
    ],
    "monthly": {
-    "2026-07": 14,
+    "2026-07": 13,
     "2026-08": 11,
     "2026-09": 8,
     "2026-10": 14,
@@ -379,7 +379,7 @@
     "2027-01-07",
     "2027-01-15"
    ],
-   "freq_per_week": 16.3,
+   "freq_per_week": 16.0,
    "stores_worked": [
     "西葛西店"
    ]
@@ -587,38 +587,39 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/42f033ee8e78ca62f729c5b08fa00cffaac94fef-3072x3822.jpg?w=400&h=600&fit=crop",
    "line_url": "https://lin.ee/T9NDLro",
    "slug": "otsuka",
-   "total_days": 58,
+   "total_days": 60,
    "avg_hours": 6.2,
    "weekday_dist": [
     12,
     0,
     15,
-    16,
-    14,
+    17,
+    15,
     1,
     0
    ],
    "monthly": {
-    "2026-07": 10,
+    "2026-07": 9,
     "2026-08": 8,
     "2026-09": 12,
     "2026-10": 11,
     "2026-11": 7,
-    "2026-12": 10
+    "2026-12": 10,
+    "2027-01": 3
    },
    "recent_dates": [
-    "2026-12-07",
-    "2026-12-09",
-    "2026-12-10",
     "2026-12-11",
     "2026-12-16",
     "2026-12-17",
     "2026-12-21",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2027-01-13",
+    "2027-01-14",
+    "2027-01-15"
    ],
-   "freq_per_week": 19.3,
+   "freq_per_week": 12.0,
    "stores_worked": [
     "西葛西店",
     "新橋店"
@@ -730,19 +731,19 @@
    "image": "https://cdn.sanity.io/images/64ec3zln/production/20d5dfe901a8c72c142ec3e371f105cb96ecd8cc-1108x1477.jpg?w=400&h=600&fit=crop",
    "line_url": null,
    "slug": "tsuchiya",
-   "total_days": 15,
+   "total_days": 14,
    "avg_hours": 5.7,
    "weekday_dist": [
     3,
     1,
-    2,
+    1,
     3,
     0,
     5,
     1
    ],
    "monthly": {
-    "2026-07": 8,
+    "2026-07": 7,
     "2026-08": 5,
     "2026-10": 1,
     "2026-12": 1
@@ -951,13 +952,13 @@
   }
  ],
  "week_apr18": {},
- "total_schedules": 4208,
+ "total_schedules": 4191,
  "date_range": {
-  "from": "2026-07-01",
+  "from": "2026-07-02",
   "to": "2027-01-16"
  },
- "generated_at": "2026-12-28T09:27:11.096231+09:00",
- "today": "2026-12-28",
+ "generated_at": "2026-12-29T12:21:00.421118+09:00",
+ "today": "2026-12-29",
  "stores": [
   {
    "id": "78e6e5ea-a294-45e3-a547-0ed29c6922cc",
